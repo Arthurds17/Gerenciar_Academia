@@ -34,7 +34,7 @@ gerenciador_academia/
 
 ---
 
-## ⚙️ Pré-requisitos e Instalação
+## Pré-requisitos e Instalação
 
 1. **Python 3.10+** (com Tkinter incluso)
 2. **MySQL Server 8.0+** (local ou remoto)
