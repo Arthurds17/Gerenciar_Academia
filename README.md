@@ -1,10 +1,10 @@
-# 🏋️ IronPulse Academy — Gerenciador de Academia
+# IronPulse Academy — Gerenciador de Academia
 
 Aplicação desktop desenvolvida em **Python** com **Tkinter**, banco de dados **MySQL**, gráficos interativos com **Matplotlib**, registro de erros em **`error.log`** e arquitetura baseada em **Programação Orientada a Objetos (POO)**.
 
 ---
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```text
 gerenciador_academia/
@@ -46,7 +46,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🗄️ Banco de Dados (Modo Híbrido: MySQL + Local Embutido)
+## Banco de Dados (Modo Híbrido: MySQL + Local Embutido)
 
 O sistema possui arquitetura híbrida para funcionar tanto com **MySQL** (exigido no trabalho) quanto **fora da caixa em qualquer computador**, sem precisar configurar servidor externo:
 
@@ -56,7 +56,7 @@ O sistema possui arquitetura híbrida para funcionar tanto com **MySQL** (exigid
 
 ---
 
-## 🔐 Credenciais de Acesso Padrão
+## Credenciais de Acesso Padrão
 
 | Usuário    | Senha      | Perfil        |
 |------------|------------|---------------|
@@ -65,7 +65,7 @@ O sistema possui arquitetura híbrida para funcionar tanto com **MySQL** (exigid
 
 ---
 
-## ▶️ Execução
+## Execução
 
 ```bash
 python main.py
